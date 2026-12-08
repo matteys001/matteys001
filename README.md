@@ -15,6 +15,7 @@ I connect business strategy with technology execution — modernizing enterprise
 <p>
   <a href="https://www.linkedin.com/in/sumitmattey/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/@AIGuy-2050"><img src="https://img.shields.io/badge/AI_GUY_2050-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="AI Guy 2050"></a>
+  <a href="https://www.instagram.com/aiguy2050/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram AI Guy 2050"></a>
   <a href="https://medium.com/doctorsalesforce"><img src="https://img.shields.io/badge/MEDIUM-111111?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="mailto:sumit@matteys.com"><img src="https://img.shields.io/badge/CONTACT-555555?style=flat-square&logo=minutemailer&logoColor=white" alt="Email"></a>
 </p>
@@ -219,6 +220,7 @@ I also run **AI Guy 2050**, an educational initiative exploring practical AI con
 
 <p align="center">
 <a href="https://www.youtube.com/@AIGuy-2050"><img src="https://img.shields.io/badge/WATCH_AI_GUY_2050-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch AI Guy 2050"></a>
+<a href="https://www.instagram.com/aiguy2050/"><img src="https://img.shields.io/badge/FOLLOW_AI_GUY_2050-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow AI Guy 2050 on Instagram"></a>
 <a href="https://medium.com/doctorsalesforce"><img src="https://img.shields.io/badge/READ_MY_WRITING-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Read my writing"></a>
 </p>
 
